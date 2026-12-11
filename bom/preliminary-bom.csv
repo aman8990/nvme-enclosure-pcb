@@ -1,0 +1,10 @@
+Reference,Description,Manufacturer,Manufacturer_Part_Number,Quantity,Status,Notes
+U1,USB-to-PCIe/NVMe bridge,Realtek,RTL9210B-CG,1,CANDIDATE ONLY,Requires authorized sourcing and approved reference design/firmware
+J1,USB Type-C receptacle,TBD,TBD,1,NOT SELECTED,Must support USB 3.2 Gen 2 and match mechanical constraints
+J2,M.2 M-Key socket,TBD,TBD,1,NOT SELECTED,Must support the selected retention strategy for 2230/2242/2260/2280
+U2,USB SuperSpeed ESD protection,TBD,TBD,As required,NOT SELECTED,Low-capacitance part selected after SI review
+U3,USB VBUS protection/filtering,TBD,TBD,As required,NOT SELECTED,Select after power budget and Type-C implementation review
+U4,SPI flash,TBD,TBD,As required,NOT DETERMINED,Only if required by approved controller design/firmware
+Y1,25 MHz crystal,TBD,TBD,1,CANDIDATE CATEGORY,Load capacitance and tolerance must follow controller documentation
+D1,Status LED,TBD,TBD,1,OPTIONAL,Pin multiplexing and drive capability must be confirmed
+R/C/L,Passive components,TBD,TBD,As required,NOT SELECTED,Values and ratings require approved reference design and calculations
