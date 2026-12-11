@@ -23,3 +23,12 @@ This is an engineering workspace, not a fabrication-ready release. The controlle
 See docs/requirements.md, docs/architecture.md, docs/manufacturing-gates.md and bom/preliminary-bom.csv.
 
 **Do not send this repository to a fabricator as manufacturing data.** It currently contains no validated schematic, routed PCB, Gerbers, drill files, pick-and-place data or tested firmware.
+
+## Latest engineering research
+
+- [RTL9210B reference-design review](docs/reference-design-review.md)
+- [Design decision log and LionCircuits constraints](docs/decision-log.md)
+- [Realtek design-package request](vendor-requests/realtek-design-package-request.md)
+- [LionCircuits engineering and assembly questions](vendor-requests/lioncircuits-design-and-assembly-questions.md)
+
+The project is still in the documentation and design-input stage. The next hard dependency is the authorized controller design package and firmware access. No unverified third-party schematic has been copied into this repository.
